@@ -1,0 +1,192 @@
+
+.petSection {
+  display: grid;
+  gap: 22px;
+}
+
+.petCard {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 28px;
+  padding: 30px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #292e55, #484b82);
+  color: white;
+  box-shadow: 0 15px 35px rgba(40, 43, 85, 0.15);
+}
+
+.petAvatar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.1);
+  min-height: 190px;
+}
+
+.petEmoji {
+  font-size: 76px;
+}
+
+.petName {
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.petDetails {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 17px;
+}
+
+.levelLabel {
+  color: #c7c9ee;
+  font-size: 13px;
+}
+
+.level {
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.progressTrack {
+  height: 12px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.2);
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 20px;
+  background: #7ee6b0;
+  transition: width 0.4s ease;
+}
+
+.progressHint {
+  color: #c7c9ee;
+  font-size: 12px;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.statCard {
+  padding: 22px;
+  border: 1px solid #e9eaf3;
+  border-radius: 17px;
+  background: white;
+}
+
+.statValue {
+  font-size: 27px;
+  font-weight: 800;
+  color: #292e55;
+}
+
+.statLabel {
+  margin-top: 7px;
+  color: #85899c;
+  font-size: 13px;
+}
+
+.sectionTitle {
+  margin-bottom: 14px;
+  font-size: 20px;
+  color: #292e55;
+}
+
+.achievementGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.achievement {
+  padding: 20px;
+  border: 1px solid #e9eaf3;
+  border-radius: 17px;
+  background: white;
+}
+
+.achievementIcon {
+  font-size: 26px;
+}
+
+.achievementName {
+  margin: 10px 0 6px;
+  font-weight: 800;
+  color: #292e55;
+}
+
+.achievementDescription {
+  color: #85899c;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.earned {
+  display: inline-block;
+  margin-top: 12px;
+  color: #218653;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.locked {
+  display: inline-block;
+  margin-top: 12px;
+  color: #999;
+  font-size: 11px;
+}
+
+.statusMessage {
+  padding: 15px;
+  border-radius: 14px;
+  background: #eeefff;
+  color: #5556a0;
+  font-size: 14px;
+}
+
+.error {
+  padding: 15px;
+  border-radius: 12px;
+  background: #fff0f0;
+  color: #b42318;
+}
+
+@media (max-width: 650px) {
+  .petCard {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .petAvatar {
+    min-height: 150px;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .achievementGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .statCard {
+    padding: 16px;
+  }
+}
